@@ -1,0 +1,30 @@
+###
+POST http://localhost:3000/users
+Content-Type: application/json
+
+{
+  "email": "john@example.com",
+  "password": "password"
+}
+
+### 
+POST http://localhost:3000/login
+Content-Type: application/json
+
+{
+  "email": "john@example.com",
+  "password": "password"
+}
+
+###
+POST http://localhost:3000/session-login
+Content-Type: application/json
+
+{
+  "email": "john@example.com",
+  "password": "password"
+}
+
+// 웹 브라우저의 주소창에 직접 입력하여 접속해야 정상적인 Google 로그인 플로우가 시작됩니다.
+// http://localhost:3000/auth/google  
+
